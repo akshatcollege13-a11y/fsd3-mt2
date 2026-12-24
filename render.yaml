@@ -13,7 +13,7 @@ services:
       - key: MONGO_URI
         sync: false
       - key: CLIENT_ORIGIN
-        sync: false
+        value: https://fsd3-mt2-akshat-frontend.onrender.com
 
   - type: web
     name: fsd3-mt2-akshat-frontend
@@ -23,7 +23,7 @@ services:
     staticPublishPath: dist
     envVars:
       - key: VITE_API_URL
-        sync: false
+        value: https://fsd3-mt2-akshat-backend.onrender.com/api
     routes:
       - type: rewrite
         source: /*
