@@ -6,8 +6,8 @@ import Complaints from "./pages/Complaints";
 import ComplaintDetails from "./pages/ComplaintDetails";
 
 // Update these constants with your actual Name and Roll Number
-const STUDENT_NAME = "Your Name";
-const STUDENT_ROLL_NUMBER = "Your Roll Number";
+const STUDENT_NAME = "Akshat Gupta";
+const STUDENT_ROLL_NUMBER = "2500320100137";
 
 function App() {
   return (
